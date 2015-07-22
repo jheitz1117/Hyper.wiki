@@ -1,0 +1,3 @@
+Extensibility points for the HyperNet suite are as follows:
+
+* **ITaskIdProvider** - Every call to a HyperNode's ProcessMessage() method is considered a task. Each task gets assigned an ID for future reference. By default, every HyperNode uses a new GUID as the ID for each new task. However, if you want to be in charge of the ID, feel free to implement the ITaskIdProvider interface and point your HyperNode's app.config to your implementation.
