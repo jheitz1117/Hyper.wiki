@@ -2,7 +2,7 @@ HyperNet is a framework for developing networks of intercommunicating services, 
 
 ###Easily Extensible
 
-Through the use of extensibility points, developers can write extensions to customize HyperNodes to do whatever is necessary to achieve their goals.
+Through the use of [[extensibility points|extensibility index]], developers can write extensions to customize HyperNodes to do whatever is necessary to achieve their goals.
 
 ###Unleashed Service Hosting
 
