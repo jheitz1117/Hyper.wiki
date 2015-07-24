@@ -1,0 +1,1 @@
+Troubleshooting your HyperNodes is a matter of taste, but the HyperNet suite's default functionality gives you a good head start. Additional control and information can be obtained by implementing your own HyperNodeActivityMonitor to record trace logs.
